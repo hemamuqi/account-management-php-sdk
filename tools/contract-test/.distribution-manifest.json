@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": {
+    ".github/actions/contract-test/action.yml": "5dcd058a40de17f92c564c9e8bd8491e47365dc64245740a894263130d3336a9",
+    ".github/workflows/contract-regression.yml": "ef098e1db3348cac6b5318684a41cce61285ca21eec578c36300f72de6311385",
+    ".github/workflows/php-contract.yml": "a6333fb651057d1b96291edfee6cab3fe3bc514c8052ef8ee69d9e13e3b235af",
+    "tools/contract-test/.gitignore": "4d56952b0fb13bf8f9b6c13a6d4c34a075bac3af447636a1df4335d7576e2f97",
+    "tools/contract-test/adapters/php/adapter.php": "63e85f4692e1f535d638bd1440d13e43f73ee9df2de1d50baa4ecc9d0b3b3f34",
+    "tools/contract-test/lib/failure_reporter.cjs": "63f984edfe22a417abeee070d90ffc091c0a976bdfc36b20e09f3f835764f34e",
+    "tools/contract-test/lib/graphql.cjs": "d8afcf46f3830ea021fae1e61ed9029ccc9e9fd4577053a3fb1c726701aaa39b",
+    "tools/contract-test/lib/runner.cjs": "24f07efd0ed56f24e3f5071f1621a56ef10c56dc39de7e54f78a8afd7fa05bad",
+    "tools/contract-test/lib/test_runner.cjs": "dc4b99241dd4df2ab4d02d0d78d424f49971a82807138498d110bd4778bd85d5",
+    "tools/contract-test/package-lock.json": "9aa1e868644c4f2a8b6303ab21913932353f61d07b3fb375d9a8545811bdf7d3",
+    "tools/contract-test/package.json": "d62b390d39296b54fed5eca0077a863a3c609d8aa167a04502b17ea63d5e7467",
+    "tools/contract-test/README.md": "9327d716ba04cdb988eb9534cca3fd36393ebc95f8fbadab833d462c1c8e45bf"
+  }
+}
